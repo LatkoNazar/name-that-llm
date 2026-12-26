@@ -1,5 +1,7 @@
 # Name That LLM — LLM authorship attribution
 
+[Validation results and baseline guide](https://latkonazar.github.io/name-that-llm/)
+
 Which language model generated a passage? This Python pipeline ranks **18 candidate LLMs** for Kaggle’s [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) competition. It combines TF-IDF features and stylometry with other classifiers in an ensemble.
 
 The evaluation measures **balanced accuracy** (mean recall across the 18 models). The two validation settings below show how the score changes when fewer models answer each prompt.
