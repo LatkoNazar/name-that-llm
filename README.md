@@ -1,14 +1,8 @@
-# Name That LLM — Identifying the Model Behind the Text
+# Name That LLM — LLM authorship attribution
 
-Research artifact for the Kaggle competition
-[**Name That LLM**](https://www.kaggle.com/competitions/name-that-llm) (Google, $50,000 prize pool):
-given a text, identify which of **18 LLMs** generated it. Metric: **balanced accuracy** (macro recall over 18 classes).
+Which language model generated a passage? This Python pipeline ranks **18 candidate LLMs** for Kaggle’s [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) competition. It combines TF-IDF features and stylometry with other classifiers in an ensemble.
 
-This repository contains the full pipeline, the validation methodology that made the results
-trustworthy, a complete write-up of what worked and what did not, and an honest map of the
-untried frontier.
-
----
+The evaluation measures **balanced accuracy** (mean recall across the 18 models). The two validation settings below show how the score changes when fewer models answer each prompt.
 
 ## Results at a glance
 
